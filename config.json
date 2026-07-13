@@ -1,0 +1,19 @@
+{
+    "Temp_in" : 14,
+    "display" : {
+        "width" : 128,
+        "height" : 64,
+        "sda": 0,
+        "scl": 1,
+        "frequency": 400000
+    },
+    "buttons" : {
+        "con" : 2,
+        "back" : 3,
+        "encoder_push" : 4
+    },
+    "encoder" : {
+        "pin_a" : 5,
+        "pin_b" : 6
+    }
+}

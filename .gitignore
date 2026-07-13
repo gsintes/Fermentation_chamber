@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+.micropico
+
+.vscode/
+
 # Distribution / packaging
 .Python
 build/
